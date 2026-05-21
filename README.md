@@ -21,3 +21,6 @@ https://github.com/souviksamaddar2634-blip
 
 LinkedIn:
 https://www.linkedin.com/in/souvik-samaddar-4441a13b3
+## 🌐 Live Portfolio
+
+https://souviksamaddar2634-blip.github.io/Portfolio
